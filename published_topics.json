@@ -1,6 +1,5 @@
 {
   "topics": [
-    "How thrust reverser pneumatic synchronization flexible shafts prevent asymmetrical bucket deployment so an airliner doesn't violently veer off the runway at 150 knots.",
     "Tokyo G-Cans Flood Cathedral: The massive subterranean surge cavern powered by 14,000-horsepower jet turbine engines to save Tokyo from monsoons",
     "Tokyo G-Cans Flood Cathedral: The massive subterranean surge cavern powered by 14,000-horsepower jet turbine engines to save Tokyo from monsoons",
     "How the Kingdom Centre in Riyadh uses a gaping parabolic skybridge aperture to split ferocious desert jetstreams clean in half to prevent shear collapse",
@@ -89,9 +88,10 @@
     "Cryogenic Vacuum Piping: How rocket fuel lines pump liquid hydrogen at minus 253 degrees Celsius through vacuum-jacketed double walls without boil-off",
     "Cryogenic Vacuum Piping: How rocket fuel lines pump liquid hydrogen at minus 253 degrees Celsius through vacuum-jacketed double walls without boil-off",
     "Cryogenic Vacuum Piping: How rocket fuel lines pump liquid hydrogen at minus 253 degrees Celsius through vacuum-jacketed double walls without boil-off",
-    "Deepwater Capping Stacks: The 3-story 300-ton hydraulic steel valve lowered 5,000 feet underwater to seal high-pressure blowout oil wells"
+    "Deepwater Capping Stacks: The 3-story 300-ton hydraulic steel valve lowered 5,000 feet underwater to seal high-pressure blowout oil wells",
+    "Tokyo G-Cans Flood Cathedral: The massive subterranean surge cavern powered by 14,000-horsepower jet turbine engines to save Tokyo from monsoons"
   ],
-  "subcluster_idx": 0,
-  "fallback_idx": 9,
-  "call_count": 405
+  "subcluster_idx": 1,
+  "fallback_idx": 16,
+  "call_count": 406
 }
