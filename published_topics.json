@@ -1,6 +1,5 @@
 {
   "topics": [
-    "How the Pratt & Whitney F135 jet engine bypass duct uses variable-area fan nozzles to prevent high-speed compressor stall during supersonic tactical combat turns.",
     "How EPB Tunnel Boring Machines maintain a pressurized earth slurry cushion behind the cutterhead to stop unstable seabed silt from instantly collapsing the surface.",
     "Why the steering mechanisms of NASA crawler-transporters require independent dual-lane tracks that rotate in opposite directions to maneuver a 2,400-ton leviathan around corners.",
     "Cryogenic Vacuum Piping: How rocket fuel lines pump liquid hydrogen at minus 253 degrees Celsius through vacuum-jacketed double walls without boil-off",
@@ -89,9 +88,10 @@
     "Rocket Stage Separation Pyrotechnics: How explosive bolts and solid retro-rockets fire in 5 milliseconds to jettison booster tanks at Mach 6",
     "Rocket Stage Separation Pyrotechnics: How explosive bolts and solid retro-rockets fire in 5 milliseconds to jettison booster tanks at Mach 6",
     "Hydraulic Synchronized Bridge Jacking: How multi-million-pound pre-built bridges are slid into place across highways in 48 hours without closing traffic",
-    "Hydraulic Synchronized Bridge Jacking: How multi-million-pound pre-built bridges are slid into place across highways in 48 hours without closing traffic"
+    "Hydraulic Synchronized Bridge Jacking: How multi-million-pound pre-built bridges are slid into place across highways in 48 hours without closing traffic",
+    "Cryogenic Vacuum Piping: How rocket fuel lines pump liquid hydrogen at minus 253 degrees Celsius through vacuum-jacketed double walls without boil-off"
   ],
-  "subcluster_idx": 0,
-  "fallback_idx": 22,
-  "call_count": 400
+  "subcluster_idx": 1,
+  "fallback_idx": 0,
+  "call_count": 401
 }
